@@ -1,1 +1,1 @@
-# Suttari-Releases
+# Suttary-Releases
